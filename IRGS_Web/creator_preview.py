@@ -44,9 +44,12 @@ def options():
             _select('supplies', 'Selected founder-household supplies', [
                 ('basic', 'Basic supplies'), ('stocked', 'Stocked supplies')]),
             _select('offer_profile', 'Optional household offers', [
-                (OFFER_PROFILE, 'Reviewed founder-household offer attempts')], optional=True)]}]
-    # world_draft supports exactly this historical setting and the two bounded
-    # fictional openings. Never turn all historical entries into draft profiles.
+                (OFFER_PROFILE, 'Reviewed founder-household offer attempts')], optional=True),
+            _select('needs_profile', 'Optional ordinary needs', [
+                ('rise-needs-2', 'Hunger, fatigue, steward relief, inspection and ford crossing'),
+                ('rise-needs-1', 'Hunger, fatigue and steward relief only')], optional=True)]}]
+    # world_draft supports exactly this historical setting and its bounded
+    # fictional quay openings. Never turn all historical entries into draft profiles.
     quay = {'id': 'historical-quay', 'title': 'A fictional life on the historical quay',
             'classification': 'mixed', 'available': False, 'fields': [],
             'source_status': 'Selected dated source unavailable'}
@@ -57,7 +60,7 @@ def options():
         selected = starting_options(profile_id='military', scenario_id='hundred-years-war',
                                     entry_id='hyw-1415', snapshot_sha256=entry['snapshot_sha256'])
         openings = [row for row in selected['playable_openings']
-                    if row['id'] in ('quay-contact-v1', 'quay-contact-decision-v1')]
+                    if row['id'] in ('quay-contact-v1', 'quay-contact-decision-v1', 'quay-deadline-v1')]
         quay.update(available=bool(openings), snapshot_sha256=entry['snapshot_sha256'],
                     source_label=selected['as_of']['label'],
                     source_status='Selected dated snapshot; fictional new human and opening',
