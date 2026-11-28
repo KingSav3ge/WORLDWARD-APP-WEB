@@ -48,7 +48,7 @@ function creatorDocument(profile,retained){
   let choices;
   if(profile.id==='rise-r00'){
     choices={template_id:'R00',...fields};
-    if(!choices.offer_profile)delete choices.offer_profile;
+    if(!choices.offer_profile)delete choices.offer_profile;if(!choices.needs_profile)delete choices.needs_profile;
   }else{
     choices={snapshot_sha256:profile.snapshot_sha256,character:{kind:'new',name:fields.character_name,species:'human',opening_id:fields.opening_id}};
   }
