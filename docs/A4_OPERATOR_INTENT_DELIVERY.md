@@ -9,7 +9,7 @@ has made this the leading naming direction subject to commercial clearance.
 ## A4-APP-01: explicit local setup
 
 A trusted operator can select a server-only profile using `--operator-config` or
-the non-secret `IRGS_OPERATOR_CONFIG` path. [Setup instructions](../app/OPERATOR_SETUP.md)
+the non-secret `IRGS_OPERATOR_CONFIG` path. [Setup instructions](../WorldWard/OPERATOR_SETUP.md)
 describe the exact required fields. The profile is a private, owner-controlled
 regular file outside the source tree and campaign saves; its separate private
 technical directory holds the existing Engine reservation ledger and scope data.
@@ -79,5 +79,5 @@ future supported-intent contracts and joined exact-set/package review. User save
 credentials, personal configuration, live inference and native Windows were not
 used in these checks. No version increase or Alpha qualification is implied.
 
-See [validation evidence](validation/A4_OPERATOR_INTENT_VALIDATION.json) for exact source,
+See validation evidence for exact source,
 pins, executed checks, skips and test boundaries.

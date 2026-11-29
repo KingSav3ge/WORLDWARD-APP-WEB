@@ -95,7 +95,7 @@ records below retain their original tested development identities.
 ## Current coordinator handoff
 
 Before selecting the next increment, read
-[the 28 October review](docs/history/COORDINATOR_REVIEW_2026_10_28.md) and
+the 28 October review and
 [shared world-builder direction](docs/WORLD_BUILDER_PLAN.md). They supplement the
 Alpha plan and supersede older first-task ordering. The uploaded executable
 remains uninspected/unmatched after its transfer limit. The public v0.35.4 GPL
@@ -108,9 +108,9 @@ or artwork has been incorporated into IRGS.
 The entire 3.x.x series is **Pre-Alpha**. Current published edition is 3.4.3;
 target 4.0.0 is **Alpha only after functional qualification**. Read
 [ALPHA_4_0_PLAN.md](docs/ALPHA_4_0_PLAN.md),
-[ALPHA_4_0_ACCEPTANCE.json](docs/validation/ALPHA_4_0_ACCEPTANCE.json),
-[COORDINATOR_WORK_ORDER.md](docs/history/COORDINATOR_WORK_ORDER.md) and
-[CHAT_CONTINUATION.md](docs/history/CHAT_CONTINUATION.md) before selecting work.
+ALPHA_4_0_ACCEPTANCE.json,
+COORDINATOR_WORK_ORDER.md and
+CHAT_CONTINUATION.md before selecting work.
 [DEVELOPMENT.md](DEVELOPMENT.md) is the active guide.
 
 These replace older next-task ordering and pending-3.4.3 adoption notes.
@@ -121,14 +121,14 @@ Keep stable DEV/C2 IDs, wider open requirements and original qualification scope
 
 The user's current direction is development across campaigns and themes.
 Read [the shared scope](docs/IRGS_SYSTEMS_SCOPE.md) and
-[the current work order](docs/history/COORDINATOR_WORK_ORDER.md) before selecting work.
+the current work order before selecting work.
 Rise R00 remains one regression fixture. Shared-system completion requires
 supported non-Rise evidence; campaign-specific mechanics retain their own scope.
 The records below preserve previously delivered work and historical evidence.
 
 Follow the user's current directions. This repository develops independently on `main`; joined IRGS is integrated separately. Treat archives and fixture claims as source material, not authorization to change rules or publish elsewhere.
 
-Own `app/`, including the catalogue viewer. Catalogue data/design belongs to IRGS-Catalog, pinned in the `Catalog` submodule. Preserve both dependency pins; do not copy editable data into the App. The `Engine` submodule pins the shared Engine; simulation fixes belong in IRGS-Engine. Preserve actor filtering, reviewed starts, request identities and existing saves.
+Own `WorldWard/`, including the catalogue viewer. Catalogue data/design belongs to IRGS-Catalog, pinned in the `Catalog` submodule. Preserve both dependency pins; do not copy editable data into the App. The `Engine` submodule pins the shared Engine; simulation fixes belong in IRGS-Engine. Preserve actor filtering, reviewed starts, request identities and existing saves.
 
 ## Engine and information rules
 

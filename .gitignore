@@ -1,10 +1,10 @@
 **/__pycache__/
 *.py[cod]
-app/saves/
-app/cache/
-app/tmp*/
-fulcrum/live/
-fulcrum/backups/
+WorldWard/saves/
+WorldWard/cache/
+WorldWard/tmp*/
+FulcrumEngine/live/
+FulcrumEngine/backups/
 development_results/
 dist/
 node_modules/

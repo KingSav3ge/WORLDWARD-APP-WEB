@@ -16,7 +16,7 @@ class ReferenceAttachmentPackagingTests(unittest.TestCase):
     def test_app_refresh_retains_code_and_excludes_local_source_attachment(self):
         with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parents[2]) as folder:
             root = Path(folder)
-            app = root / 'app'
+            app = root / 'WorldWard'
             (app / 'cache').mkdir(parents=True)
             (app / 'server.py').write_text('print("synthetic app")\n')
             (app / 'cache/reference_sources.json').write_text(json.dumps({

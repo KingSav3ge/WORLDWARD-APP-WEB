@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 
 ROOT=Path(__file__).resolve().parents[1]
-sys.path[:0]=[str(ROOT/'app'),str(ROOT/'app/tests')]
+sys.path[:0]=[str(ROOT/'WorldWard'),str(ROOT/'WorldWard/tests')]
 from server import Store,make_server
 from app_communication_fixtures import install
 

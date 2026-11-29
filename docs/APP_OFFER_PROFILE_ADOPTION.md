@@ -38,5 +38,5 @@ Windows protected setup stays unavailable pending native ACL implementation and
 qualification. Live-provider quality requires a separately authorized eligible
 route and finite budget.
 
-See [executed evidence](validation/APP_OFFER_PROFILE_VALIDATION.json) for exact source, pins
+See executed evidence for exact source, pins
 and the check boundaries.

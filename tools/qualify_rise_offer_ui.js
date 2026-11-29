@@ -4,7 +4,7 @@ const fs=require('fs'),os=require('os'),path=require('path'),assert=require('ass
 const {spawn}=require('child_process'),{chromium}=require('playwright');
 const hostCode=`import json,sys
 from pathlib import Path
-sys.path.insert(0,str(Path(sys.argv[1])/'app'))
+sys.path.insert(0,str(Path(sys.argv[1])/'WorldWard'))
 from server import make_server
 folder=Path(sys.argv[2]);server=make_server(0,folder/'saves')
 (folder/'host.json').write_text(json.dumps({'port':server.server_port}))

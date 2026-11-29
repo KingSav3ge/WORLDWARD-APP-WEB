@@ -62,7 +62,7 @@ This is a scoped contrast/focus improvement, not a complete accessibility audit.
 
 The three original browser suites remain: interface port/character review,
 shared non-Rise/Rise actions, and typed observation/work with lost replies and
-original-result recovery. See [fresh evidence](validation/INTERFACE_REFINEMENT_VALIDATION.json)
+original-result recovery. See fresh evidence
 for executed commands, actual results/skips and exact source hashes. Earlier
 `EMERGENT_INTERFACE_VALIDATION.json` is attributed to the original port.
 

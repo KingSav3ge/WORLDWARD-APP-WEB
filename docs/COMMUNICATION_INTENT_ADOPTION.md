@@ -71,5 +71,5 @@ live-provider quality requires a separately authorized eligible route and finite
 budget. The App remains 3.4.6 Pre-Alpha; the coordinator owns the next qualified
 joined edition, 3.4.7. Engine and Catalog pins are unchanged.
 
-See [validation evidence](validation/COMMUNICATION_INTENT_ADOPTION_VALIDATION.json) for exact
+See validation evidence for exact
 source, dependency identities and executed checks.

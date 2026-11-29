@@ -67,7 +67,7 @@ opening presentations are not rewritten during a read.
 
 ## Qualification and remaining work
 
-[START_CONTEXT_ADOPTION_VALIDATION.json](validation/START_CONTEXT_ADOPTION_VALIDATION.json)
+START_CONTEXT_ADOPTION_VALIDATION.json
 records fresh execution and exact sources. The three earlier Web failures now
 assert the exact legitimate calendar receipt and preserve exclusion of unsourced
 scene, resources, authority, personal contacts and historical future. The new

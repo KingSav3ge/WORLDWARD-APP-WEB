@@ -5,7 +5,7 @@ const {spawn}=require('child_process'),{chromium}=require('playwright');
 const hostCode=`
 import json,sys
 from pathlib import Path
-sys.path.insert(0,str(Path(sys.argv[1])/'app'))
+sys.path.insert(0,str(Path(sys.argv[1])/'WorldWard'))
 from server import make_server
 folder=Path(sys.argv[2])
 server=make_server(0,folder/'saves')
