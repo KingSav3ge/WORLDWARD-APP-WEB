@@ -13,3 +13,11 @@ node_modules/
 .env.*
 *.pem
 *.key
+# Folders from earlier layouts (saves stay ignored until they move)
+app/saves/
+app/cache/
+app/tmp*/
+IRGS_Web/saves/
+IRGS_Web/cache/
+fulcrum/live/
+fulcrum/backups/
