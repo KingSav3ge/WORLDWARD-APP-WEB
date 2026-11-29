@@ -80,7 +80,7 @@ shared Process and optional Solo restore callbacks remain chained.
 
 ## Tested scope and content dependency
 
-[Fresh attributed evidence](validation/COMMUNICATION_BRIDGE_VALIDATION.json) records exact
+Fresh attributed evidence records exact
 sources, executed results and remaining dependencies. Test-only selections use
 a non-Rise quay testimony channel and an R00 free-stock transfer channel. The
 R00 fixture explicitly assigns several characters to the human for actor-boundary

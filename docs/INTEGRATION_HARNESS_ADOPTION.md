@@ -45,7 +45,7 @@ was corrected and the final browser suite passed.
   gitlinks and integrity: 86 App files and 213 Catalog files; Core 3.3. Behavioral
   qualification is supplied by the tests above, not the manifest verifier.
 
-[Machine-readable evidence](validation/INTEGRATION_HARNESS_ADOPTION_VALIDATION.json)
+Machine-readable evidence
 records the selected source, tests and boundaries. Raw browser logs/screenshots
 remain outside source. No user saves, credentials, native Windows host or live
 model were used. The full Engine suite and clean joined package were not rerun.

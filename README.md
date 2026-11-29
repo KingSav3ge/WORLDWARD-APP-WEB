@@ -78,8 +78,8 @@ Continue toward the shared Alpha 4.0 functional gates and World Builder plan.
 
 Current stage: **3.4.3 Pre-Alpha**. Development target: **functional 4.0.0 Alpha**.
 Start with [the Alpha plan](docs/ALPHA_4_0_PLAN.md),
-[owner work order](docs/history/COORDINATOR_WORK_ORDER.md) and
-[continuation](docs/history/CHAT_CONTINUATION.md). All 3.x editions are Pre-Alpha.
+owner work order and
+continuation. All 3.x editions are Pre-Alpha.
 The reviewed start/communication set is already integrated in unified 3.4.3;
 older pending-adoption claims below are dated history, not the current task.
 The new plan does not claim Alpha is implemented or qualified.
@@ -88,7 +88,7 @@ Current coordinated edition: **3.4.3**; previous release: **3.3.3**.
 See [version policy](docs/VERSION_POLICY.md). Earlier baseline tables and execution
 records below retain their original tested development identities.
 
-Current development: [guide](DEVELOPMENT.md) · [chat continuation](docs/history/CHAT_CONTINUATION.md).
+Current development: [guide](DEVELOPMENT.md) · chat continuation.
 
 Independent App development for IRGS. Campaign catalogue data and designs belong to [IRGS-Catalog](https://github.com/KingSav3ge/WorldWard-Catalog), pinned in `Catalog/`. The viewer stays in this repository. This repository owns `WorldWard/`; simulation stays in [IRGS-Engine](https://github.com/KingSav3ge/Fulcrum-Engine). [IRGS/main](https://github.com/KingSav3ge/WorldWard) joins all three components.
 
@@ -114,4 +114,4 @@ See [catalogue implementation](Catalog/catalog/design/campaign_catalogue/README.
 [Development status](DEVELOPMENT.md) tracks completed, active, blocked and remaining
 App work. The Creator's **Historical Details** entry preserves explicit local ZIP
 browsing and the complete Catalog multipart archive. Candidate qualification and review are recorded
-in the [coordinator report](docs/history/COORDINATOR_REPORT.md).
+in the coordinator report.

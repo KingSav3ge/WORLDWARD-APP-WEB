@@ -108,7 +108,7 @@ presentation to the existing App envelope, then compose its complete exact text
 through the verified Catalog depot. Existing accepted presentations retain their
 original saved text and library identities. The independently authored Catalog
 compatibility records retain their historical exact consumer IDs; this current
-App pair is qualified separately in [current evidence](../docs/validation/CURRENT_COMPONENTS_VALIDATION.json).
+App pair is qualified separately in current evidence.
 
 Chromium starts both actual processes through the App controls before continuing
 them. Additional HTTP checks use Catalog's original actor inputs and private

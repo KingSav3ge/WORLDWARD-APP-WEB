@@ -2,8 +2,8 @@
 
 Current published edition is **3.4.3 Pre-Alpha**. The functional target is
 **4.0.0 Alpha** under [the shared plan](ALPHA_4_0_PLAN.md).
-Read [the owner work order](history/COORDINATOR_WORK_ORDER.md) and
-[current continuation](history/CHAT_CONTINUATION.md) for the active queue.
+Read the owner work order and
+current continuation for the active queue.
 
 The start-context adoption/communication set was already integrated and
 qualified for its bounded 3.4.3 scope. The earlier handoff below retains its
@@ -18,9 +18,9 @@ or fresh test evidence.
 ## Current delivered scope and next task
 
 Start-context adoption and the communication/source/offer bridge are delivered.
-Read [the current continuation](history/CHAT_CONTINUATION.md),
+Read the current continuation,
 [communication scope](COMMUNICATION_BRIDGE.md) and
-[fresh evidence](validation/COMMUNICATION_BRIDGE_VALIDATION.json). Current Engine/Catalog
+fresh evidence. Current Engine/Catalog
 pins remain cc450a6/e1778e0; edition stays 3.4.2. The next bounded App task is
 protected operator/launcher configuration, followed by supported-intent mapping
 and non-secret diagnostics. Normal-start communication content selection,
@@ -32,14 +32,14 @@ records. The earlier review and interface assignment below retain their history.
 
 The first readiness/context deliveries have been reviewed. Engine API 1 is
 published; App and Catalog adoption remain open. The coordinator fixed App
-module/test name collisions. Follow [COORDINATOR_WORK_ORDER.md](history/COORDINATOR_WORK_ORDER.md)
-and [the current review](history/COORDINATOR_START_REVIEW_2026_10_26.md) before
+module/test name collisions. Follow COORDINATOR_WORK_ORDER.md
+and the current review before
 selecting work. Earlier records below retain their dated scope. Unified
 3.4.2 remains published; next joined release is 3.4.3 after qualification.
 
 Current continuation after the 26 October evaluation is
-[COORDINATOR_WORK_ORDER.md](history/COORDINATOR_WORK_ORDER.md), supported by
-[PLAYABILITY_REVIEW_3_4_2.md](history/PLAYABILITY_REVIEW_3_4_2.md). The port/refinement
+COORDINATOR_WORK_ORDER.md, supported by
+PLAYABILITY_REVIEW_3_4_2.md. The port/refinement
 is delivered. Prioritize explicit start readiness and the first usable actor
 context, then the communication bridge and protected operator configuration.
 The dated original interface handoff below remains historical source context.
@@ -65,9 +65,9 @@ actor-filtered API and pinned Engine remain authoritative. Keep the original
 branch and all adopted catalogue/world references intact.
 
 Read [the port scope](EMERGENT_INTERFACE_PORT.md),
-[executed validation](validation/EMERGENT_INTERFACE_VALIDATION.json),
+executed validation,
 [the development guide](../DEVELOPMENT.md) and
-[the work order](history/COORDINATOR_WORK_ORDER.md).
+the work order.
 
 ## Delivered interface
 
@@ -93,7 +93,7 @@ port commit's results, not new execution by this documentation handoff.
 
 The bounded reading/navigation refinement is implemented in the current App
 source. See [its scope](INTERFACE_REFINEMENT.md) and
-[fresh executed evidence](validation/INTERFACE_REFINEMENT_VALIDATION.json). It covers the
+fresh executed evidence. It covers the
 reproduced settings/toolbar mismatch, keyboard focus, stacked drawers and Story
 label contrast across the three supported contexts. The original assignment
 below is retained as scope history; the next independent task is the protected

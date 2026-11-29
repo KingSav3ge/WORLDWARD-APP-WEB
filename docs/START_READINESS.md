@@ -60,7 +60,7 @@ process, save, restore and original-result recovery contracts remain in effect.
 
 ## Checks and limits
 
-Fresh results are in [START_READINESS_VALIDATION.json](validation/START_READINESS_VALIDATION.json).
+Fresh results are in START_READINESS_VALIDATION.json.
 The normal-host browser qualification starts with an empty temporary store and
 uses actual Library/character/founding controls. It covers existing John/1415,
 deliberate new-character reference use, a new human with the fictional quay and

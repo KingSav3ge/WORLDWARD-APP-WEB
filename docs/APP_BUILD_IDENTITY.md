@@ -71,4 +71,4 @@ restart/offline behavior and a qualified adapter; then A4-APP-02 and A4-APP-03.
 
 The initial publication attempt was interrupted when automatic review hit an
 account usage limit. The final-source checks above were rerun after access
-returned. See [machine-readable evidence](validation/APP_BUILD_IDENTITY_VALIDATION.json).
+returned. See machine-readable evidence.
