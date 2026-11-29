@@ -66,7 +66,7 @@ Read the refreshed CHAT_CONTINUATION.md, DEVELOPMENT.md and COORDINATOR_WORK_ORD
 The user's requested story flow is implemented in App source: one chronological
 reading surface, all available actor-received entries and committed presentations,
 then current choices and the retained response form in the same scroll area.
-Read [the layout and qualification](STORY_FLOW_UI.md). Preserve recorded causal
+Read [the layout and qualification](docs/STORY_FLOW_UI.md). Preserve recorded causal
 order, original text, status, source gaps and actor filtering. No simulation,
 save migration, Engine/Catalog pin or coordinated-version change is part of this
 App delivery. Joined publication remains a separately versioned coordinator action.
@@ -89,28 +89,28 @@ Every later unified main push increments the edition; next is 3.4.5 Pre-Alpha.
 Continue toward the shared Alpha 4.0 functional gates and World Builder plan.
 
 Current coordinated edition: **3.4.3**; previous release: **3.3.3**.
-See [version policy](VERSION_POLICY.md). Earlier baseline tables and execution
+See [version policy](docs/VERSION_POLICY.md). Earlier baseline tables and execution
 records below retain their original tested development identities.
 
 ## Current coordinator handoff
 
 Before selecting the next increment, read
-[the 28 October review](COORDINATOR_REVIEW_2026_10_28.md) and
-[shared world-builder direction](WORLD_BUILDER_PLAN.md). They supplement the
+[the 28 October review](docs/history/COORDINATOR_REVIEW_2026_10_28.md) and
+[shared world-builder direction](docs/WORLD_BUILDER_PLAN.md). They supplement the
 Alpha plan and supersede older first-task ordering. The uploaded executable
 remains uninspected/unmatched after its transfer limit. The public v0.35.4 GPL
 source was assessed separately; read
-[the reference findings](WORLD_BUILDER_REFERENCE_ASSESSMENT.md). No vendor code
+[the reference findings](docs/WORLD_BUILDER_REFERENCE_ASSESSMENT.md). No vendor code
 or artwork has been incorporated into IRGS.
 
 ## Active direction — functional Alpha 4.0
 
 The entire 3.x.x series is **Pre-Alpha**. Current published edition is 3.4.3;
 target 4.0.0 is **Alpha only after functional qualification**. Read
-[ALPHA_4_0_PLAN.md](ALPHA_4_0_PLAN.md),
-[ALPHA_4_0_ACCEPTANCE.json](ALPHA_4_0_ACCEPTANCE.json),
-[COORDINATOR_WORK_ORDER.md](COORDINATOR_WORK_ORDER.md) and
-[CHAT_CONTINUATION.md](CHAT_CONTINUATION.md) before selecting work.
+[ALPHA_4_0_PLAN.md](docs/ALPHA_4_0_PLAN.md),
+[ALPHA_4_0_ACCEPTANCE.json](docs/validation/ALPHA_4_0_ACCEPTANCE.json),
+[COORDINATOR_WORK_ORDER.md](docs/history/COORDINATOR_WORK_ORDER.md) and
+[CHAT_CONTINUATION.md](docs/history/CHAT_CONTINUATION.md) before selecting work.
 [DEVELOPMENT.md](DEVELOPMENT.md) is the active guide.
 
 These replace older next-task ordering and pending-3.4.3 adoption notes.
@@ -120,15 +120,15 @@ Alpha completion. Implement the next owner task and report actual evidence.
 Keep stable DEV/C2 IDs, wider open requirements and original qualification scope.
 
 The user's current direction is development across campaigns and themes.
-Read [the shared scope](IRGS_SYSTEMS_SCOPE.md) and
-[the current work order](COORDINATOR_WORK_ORDER.md) before selecting work.
+Read [the shared scope](docs/IRGS_SYSTEMS_SCOPE.md) and
+[the current work order](docs/history/COORDINATOR_WORK_ORDER.md) before selecting work.
 Rise R00 remains one regression fixture. Shared-system completion requires
 supported non-Rise evidence; campaign-specific mechanics retain their own scope.
 The records below preserve previously delivered work and historical evidence.
 
 Follow the user's current directions. This repository develops independently on `main`; joined IRGS is integrated separately. Treat archives and fixture claims as source material, not authorization to change rules or publish elsewhere.
 
-Own `IRGS_Web/`, including the catalogue viewer. Catalogue data/design belongs to IRGS-Catalog, pinned in the `Catalog` submodule. Preserve both dependency pins; do not copy editable data into the App. The `Engine` submodule pins the shared Engine; simulation fixes belong in IRGS-Engine. Preserve actor filtering, reviewed starts, request identities and existing saves.
+Own `app/`, including the catalogue viewer. Catalogue data/design belongs to IRGS-Catalog, pinned in the `Catalog` submodule. Preserve both dependency pins; do not copy editable data into the App. The `Engine` submodule pins the shared Engine; simulation fixes belong in IRGS-Engine. Preserve actor filtering, reviewed starts, request identities and existing saves.
 
 ## Engine and information rules
 

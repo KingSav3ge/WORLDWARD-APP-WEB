@@ -11,7 +11,7 @@ from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request,urlopen
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / 'IRGS_Web'))
+sys.path.insert(0, str(ROOT / 'app'))
 from server import make_server, Store
 from engine_paths import ENGINE_ROOT
 from catalog_paths import CATALOG_ROOT
@@ -85,7 +85,7 @@ def qualify():
             assert all(source_stamp(manifest.parent/name)==stamp for name,stamp in inputs.items())
             result={'status':'passed', 'engine_commit': source_commit(ENGINE_ROOT.parent),
                     'catalog_commit': source_commit(CATALOG_ROOT.parent),'archive_bytes':document['archive']['bytes'],'archive_sha256':status['sha256'],
-                    'app_release_sha256':file_hash(ROOT / 'IRGS_Web/release.json'),
+                    'app_release_sha256':file_hash(ROOT / 'app/release.json'),
                     'qualifier_sha256':file_hash(Path(__file__)),
                     'manifest_sha256':status['manifest_sha256'],'parts':len(document['parts']),
                     'collections':first_rows,'elapsed_seconds':round(time.monotonic()-started,2),

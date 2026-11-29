@@ -1,2 +1,2 @@
 @echo off
-call "%~dp0IRGS_Web\Start-IRGS.cmd" %*
+call "%~dp0app\Start-IRGS.cmd" %*
