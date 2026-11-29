@@ -5,7 +5,7 @@ const {spawn}=require('child_process'),{chromium}=require('playwright');
 const hostCode=String.raw`
 import json,sys
 from pathlib import Path
-sys.path.insert(0,str(Path(sys.argv[1])/'IRGS_Web'))
+sys.path.insert(0,str(Path(sys.argv[1])/'app'))
 from server import make_server
 folder=Path(sys.argv[2])
 host=make_server(0,folder/'saves',reference_config=folder/'no-personal-config.json',reference_cache=folder/'cache',solo_configuration=None)

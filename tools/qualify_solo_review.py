@@ -17,7 +17,7 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / 'IRGS_Web'))
+sys.path.insert(0, str(ROOT / 'app'))
 from server import Store, make_server
 from engine_paths import ENGINE_ROOT
 from rise_campaigns import create
@@ -37,8 +37,8 @@ def qualify(commit):
         raise ValueError('Catalog snapshot is not a commit')
     with tempfile.TemporaryDirectory(prefix='irgs-solo-qualification-') as folder:
         root = Path(folder)
-        prefix = 'IRGS_Catalog/evaluation/solo_r00_v1/'
-        module_name = 'IRGS_Catalog/solo_evaluation.py'
+        prefix = 'catalog/evaluation/solo_r00_v1/'
+        module_name = 'catalog/solo_evaluation.py'
         files = git('ls-tree', '-r', '--name-only', commit, '--', prefix, module_name).decode().splitlines()
         for name in files:
             if (not name.startswith(prefix) and name != module_name) or '..' in Path(name).parts:
