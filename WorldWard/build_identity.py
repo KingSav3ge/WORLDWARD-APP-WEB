@@ -19,7 +19,7 @@ def running_build():
     app = Path(__file__).resolve().parent
     try:
         version = json.loads((app.parent / 'VERSION.json').read_text(encoding='utf-8'))['version']
-        if not isinstance(version, str) or not re.fullmatch(r'\d+\.\d+\.\d+', version):
+        if not isinstance(version, str) or not re.fullmatch(r'\d+\.\d+\.\d+(?:\.[1-9]\d*)?', version):
             version = None
     except (OSError, ValueError, KeyError, TypeError):
         version = None
