@@ -46,6 +46,7 @@ def options():
             _select('offer_profile', 'Optional household offers', [
                 (OFFER_PROFILE, 'Reviewed founder-household offer attempts')], optional=True),
             _select('needs_profile', 'Optional ordinary needs', [
+                ('rise-needs-3', 'Needs, steward, ford, foraging and Oren\u2019s own day and offers'),
                 ('rise-needs-2', 'Hunger, fatigue, steward relief, inspection and ford crossing'),
                 ('rise-needs-1', 'Hunger, fatigue and steward relief only')], optional=True)]}]
     # world_draft supports exactly this historical setting and its bounded
