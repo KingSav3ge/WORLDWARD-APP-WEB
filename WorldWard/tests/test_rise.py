@@ -61,6 +61,22 @@ class RiseTests(unittest.TestCase):
         saved['revision'] = result['revision']
         return result
 
+    def test_rise_needs_3_foraging_and_oren_offer_through_the_host(self):
+        saved = self.begin(permission='held', needs_profile='rise-needs-3')
+        review = self.call('/api/rise/preview', {'choices': self.setup_payload(request='x', permission='held', needs_profile='rise-needs-3')['choices']})
+        self.assertIn('Oren remembers', review['needs_setup']['summary'])
+        self.camp(saved)
+        result = self.act(saved, 'forage')
+        self.assertIn('foraging', json.dumps(result))
+        for _ in range(90):  # wait at the commons until Oren offers after a shortfall
+            text = json.dumps(self.act(saved, 'wait_hour'))
+            if 'Oren offers you' in text:
+                break
+        self.act(saved, 'walk_commons')
+        text = json.dumps(self.act(saved, 'inspect'))
+        self.assertIn('Oren offers you 2 grain portions', text)
+        self.assertIn('accept', json.dumps(self.act(saved, 'accept_deal')).lower())
+
     def test_new_material_remains_inspectable_with_explicit_unknown_unit(self):
         saved = self.begin()
         self.creator_event(saved, 'establish_stock', location='founder-home', material='water',
