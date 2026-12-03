@@ -66,6 +66,7 @@ async function openCampaign(id,options={}){
   stashDraft();rememberScroll();invalidateActionReview();const request=++campaignRequest,selected=id||'',mode=workspaceMode;
   $('#campaign').value=selected;current=null;currentBinding=null;transportPending=null;loadingCampaign=Boolean(selected);render();
   if(!selected){localStorage.removeItem('irgs-active');return true;}
+  if((campaignSummaries||[]).find(campaign=>campaign.id===selected)?.kind==='living-rise'){loadingCampaign=false;location.assign('/living-rise#'+encodeURIComponent(selected));return false;}
   const query=new URLSearchParams();if(options.actorId)query.set('actor_id',options.actorId);
   try{const result=await api('playthrough/'+encodeURIComponent(selected)+(query.size?'?'+query.toString():''),undefined,{creator:mode==='creator'});
     if(request!==campaignRequest||$('#campaign').value!==selected||workspaceMode!==mode)return false;
@@ -894,7 +895,7 @@ $('#delete-form').onsubmit=async event=>{event.preventDefault();if(!deleteTarget
 $('#export').onclick=()=>{if(!current||busy||loadingCampaign)return;const full=workspaceMode==='creator'&&current.mode==='creator'&&current.state,data=full||current,blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download=`IRGS-${full?'full-save':'known-view'}-${current.id}-r${current.revision}.json`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
 if(typeof addEventListener==='function')addEventListener('hashchange',applyCurrentRoute);
 applyPreferences();syncControls();
-(async()=>{try{const campaigns=await refreshList();await loadFeatureNav({applyRoute:false});const previous=localStorage.getItem('irgs-active'),id=campaigns.find(campaign=>campaign.id===previous)?.id||campaigns[0]?.id;if(id)await openCampaign(id);else{view='home';render();}applyCurrentRoute();}catch(error){notice('Cannot connect to the IRGS host: '+error.message,true);$('#content').innerHTML='<div class="empty">Start the local server and reload this page.</div>';}})();
+(async()=>{try{const campaigns=await refreshList();await loadFeatureNav({applyRoute:false});const previous=localStorage.getItem('irgs-active'),id=campaigns.find(campaign=>campaign.id===previous&&campaign.kind!=='living-rise')?.id||campaigns.find(campaign=>campaign.kind!=='living-rise')?.id;if(id)await openCampaign(id);else{view='home';render();}applyCurrentRoute();}catch(error){notice('Cannot connect to the IRGS host: '+error.message,true);$('#content').innerHTML='<div class="empty">Start the local server and reload this page.</div>';}})();
 
 // Keep the local host alive while this page is open; the launcher stops it about two
 // minutes after the last WorldWard page closes. If it has stopped, say how to restart.

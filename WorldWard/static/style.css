@@ -292,3 +292,4 @@ body[data-workspace=story] .workspace-heading,body[data-workspace=home] .workspa
 .local-draft-options{display:flex;flex-wrap:wrap;gap:8px}
 .local-draft-options button{font-size:11px;color:var(--reading-ink);border-color:var(--reading-line-color)}
 .own-response-panel[open]{max-height:50%;overflow-y:auto;overscroll-behavior:contain}
+a.living-rise-link{display:inline-flex;align-items:center;min-height:44px;padding:10px 15px;border:1px solid transparent;border-radius:6px;text-decoration:none;margin:4px 0}

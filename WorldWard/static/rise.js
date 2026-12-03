@@ -7,7 +7,7 @@ function riseElapsedLabel(seconds){
 }
 
 function riseCard(campaign){
-  return `<article class="panel library-campaign rise-library"><span class="eyebrow">SETTLEMENT CAMPAIGN</span><h2>${esc(campaign.title)}</h2><p>${esc(campaign.summary)}</p><p class="note">Start with a clearly fictional founding example. Its work, travel and provision values are disclosed before you begin.</p><button type="button" class="primary" data-rise-setup>Begin a founding story</button><details><summary>All eight design families</summary><ul>${(campaign.templates||[]).filter(t=>t.id!=='R00').map(t=>`<li>${esc(t.id)} · ${esc(t.title)} — ${esc(t.status)}</li>`).join('')}</ul></details></article>`;
+  return `<article class="panel library-campaign rise-library"><span class="eyebrow">SETTLEMENT CAMPAIGN</span><h2>${esc(campaign.title)}</h2><p>${esc(campaign.summary)}</p><p class="note">Start with a clearly fictional founding example. Its work, travel and provision values are disclosed before you begin.</p><button type="button" class="primary" data-rise-setup>Begin a founding story</button> <a class="primary living-rise-link" href="/living-rise">Rise on the living duchy →</a><p class="note">New: found a household on a grant near Greywater Reach in a duchy that lives day by day.</p><details><summary>All eight design families</summary><ul>${(campaign.templates||[]).filter(t=>t.id!=='R00').map(t=>`<li>${esc(t.id)} · ${esc(t.title)} — ${esc(t.status)}</li>`).join('')}</ul></details></article>`;
 }
 
 function riseChoicesForm(){

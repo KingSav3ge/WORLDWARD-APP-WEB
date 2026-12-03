@@ -99,14 +99,14 @@ class Store:
         return record
 
     def listing(self):
-        return [{k: r[k] for k in ('id', 'name', 'revision')} for r in
+        return [{k: r[k] for k in ('id', 'name', 'revision', 'kind') if k in r} for r in
                 (json.loads(p.read_text(encoding='utf-8')) for p in sorted(self.folder.glob('*.json')))]
 
     def trash_path(self, key):
         return self.folder / 'trash' / self.path(key).name
 
     def trash_listing(self):
-        return [{k: r[k] for k in ('id', 'name', 'revision')} for r in
+        return [{k: r[k] for k in ('id', 'name', 'revision', 'kind') if k in r} for r in
                 (json.loads(p.read_text(encoding='utf-8')) for p in sorted((self.folder / 'trash').glob('*.json')))]
 
     def delete(self, key, revision):
@@ -426,6 +426,8 @@ def make_server(port=8765, folder=None, *, reference_library=None, reference_err
     communications = CommunicationService(store)
     from intent_bridge import IntentService
     intents = IntentService(store)
+    from living_rise import LivingRiseService
+    living = LivingRiseService(store)
     token = secrets.token_urlsafe(32)
     from build_identity import running_build
     build = running_build()
@@ -503,9 +505,17 @@ def make_server(port=8765, folder=None, *, reference_library=None, reference_err
                         result = references.read('record', query.get('collection', [''])[0],
                             int(query.get('row', ['0'])[0]))
                     return self.reply(200, result)
+                if path.startswith('/api/living-rise/game/'):
+                    # Rise on the living duchy: the engine's views of what the founder knows
+                    self.session()
+                    since = query.get('since_day', [None])[0]
+                    return self.reply(200, living.view(path.rsplit('/', 1)[1],
+                                                       None if since is None else int(since)))
                 with store.lock:
                     if path.startswith('/api/playthrough/'):
                         self.session()
+                        if store.read(path.rsplit('/',1)[1]).get('kind') == 'living-rise':
+                            raise ValueError('This is a living Rise game. Open it from Rise on the living duchy.')
                         if mode=='creator':self.creator(mode)
                         projection = playthrough(store.read(path.rsplit('/',1)[1]),
                             query.get('actor_id',[None])[0],mode=mode)
@@ -641,6 +651,9 @@ def make_server(port=8765, folder=None, *, reference_library=None, reference_err
                         self.creator(mode)
                         return self.reply(200, presentation_binding(store.read(path.rsplit('/', 1)[1])['state']))
                 files = {'/': ('index.html', 'text/html'), '/app.js': ('app.js', 'text/javascript'), '/style.css': ('style.css', 'text/css'), '/voyage.svg': ('voyage.svg', 'image/svg+xml'), '/rise.js': ('rise.js', 'text/javascript'), '/catalogue.js': ('catalogue.js', 'text/javascript'), '/solo.js': ('solo.js', 'text/javascript'), '/processes.js': ('processes.js', 'text/javascript'), '/responses.data.js': ('responses.data.js', 'text/javascript'), '/responses.js': ('responses.js', 'text/javascript'), '/routine.js': ('routine.js', 'text/javascript'), '/themes.js': ('themes.js', 'text/javascript'), '/themes.css': ('themes.css', 'text/css')}
+                files.update({'/living-rise': ('living-rise.html', 'text/html'),
+                    '/living-rise.js': ('living-rise.js', 'text/javascript'),
+                    '/living-rise.css': ('living-rise.css', 'text/css')})
                 files.update({'/creator.js': ('creator.js', 'text/javascript'), '/communications.js': ('communications.js', 'text/javascript'), '/intents.js': ('intents.js', 'text/javascript'), '/preview.js': ('preview.js', 'text/javascript'),
                     '/preview.css': ('preview.css', 'text/css'), '/fonts.css': ('fonts.css', 'text/css'),
                     '/historical-landscape.jpg': ('historical-landscape.jpg', 'image/jpeg')})
@@ -685,6 +698,11 @@ def make_server(port=8765, folder=None, *, reference_library=None, reference_err
                     if path == '/api/ai/accept' and result.get('status') == 'unavailable':
                         return self.reply(422, {**result, 'error': result['message']})
                     return self.reply(200, result)
+                if path in ('/api/living-rise/create', '/api/living-rise/command'):
+                    # Long waits run outside the shared store lock; the service keeps its own lock and
+                    # writes its records through the store.
+                    operation = living.create if path.endswith('/create') else living.command
+                    return self.reply(200, operation(data))
                 with store.lock:
                     if path in ('/api/event','/api/frontier','/api/events','/api/mandate','/api/resolve','/api/fork'):
                         self.creator(mode)
